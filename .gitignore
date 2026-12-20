@@ -1,0 +1,15 @@
+.DS_Store
+*.log
+*.lock
+.env*
+node_modules/
+__pycache__/
+Cache/
+Workspaces/
+*.esproj
+SketchDraft.json
+UIStudioDraft.json
+Sketch Studio Library/
+Sketch Exports/
+UI Exports/
+UI Templates/

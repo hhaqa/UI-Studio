@@ -1,0 +1,35 @@
+1
+00:00:00,420 --> 00:00:03,421
+One button. A game, or an interactive Lens?
+
+2
+00:00:04,350 --> 00:00:08,723
+Open UI Studio in Lens Studio. Choose Shooter, and click Game Flow.
+
+3
+00:00:10,230 --> 00:00:15,578
+Select Fire, then Smart Connect. See that trigger? It runs whenever the weapon fires.
+
+4
+00:00:16,270 --> 00:00:21,182
+Behavior starts the weapon. Lift your finger, and it stops. Only hits earn points.
+
+5
+00:00:22,400 --> 00:00:26,593
+Want the same control in an interactive Lens? Let's put a planet on the screen.
+
+6
+00:00:28,220 --> 00:00:32,476
+Choose Scene object, pick the planet, then select Toggle. Click Connect.
+
+7
+00:00:34,240 --> 00:00:38,233
+Add it to your scene. One tap reveals the planet. Another hides it.
+
+8
+00:00:40,180 --> 00:00:43,545
+Back in Shooter, export your interface as a package.
+
+9
+00:00:44,370 --> 00:00:47,061
+Bring it into your next project, and keep creating.
